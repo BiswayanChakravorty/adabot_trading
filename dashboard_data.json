@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:51:15.568222+00:00",
+  "generated_at": "2026-12-30T03:05:14.046196+00:00",
   "refresh_interval_minutes": 60,
   "default_asset": "Bitcoin",
   "agent": {
@@ -13,61 +13,41 @@
     {
       "asset": "Bitcoin",
       "type": "crypto",
-      "price": 4499560.0,
-      "24h_change_pct": -1.21,
-      "30d_change_pct": -20.13
+      "price": 4511305.0,
+      "24h_change_pct": -1.3,
+      "30d_change_pct": -19.52
     },
     {
       "asset": "Ethereum",
       "type": "crypto",
-      "price": 143752.0,
-      "24h_change_pct": -1.5,
-      "30d_change_pct": -7.54
+      "price": 144600.0,
+      "24h_change_pct": -1.79,
+      "30d_change_pct": -6.58
     },
     {
       "asset": "XRP",
       "type": "crypto",
-      "price": 70.24,
-      "24h_change_pct": -2.3,
-      "30d_change_pct": -20.72
+      "price": 70.25,
+      "24h_change_pct": -2.19,
+      "30d_change_pct": -19.71
     },
     {
       "asset": "Solana",
       "type": "crypto",
-      "price": 5550.18,
-      "24h_change_pct": -0.29,
-      "30d_change_pct": -17.54
+      "price": 5562.26,
+      "24h_change_pct": -0.87,
+      "30d_change_pct": -16.68
     },
     {
       "asset": "Dogecoin",
       "type": "crypto",
-      "price": 4.33,
-      "24h_change_pct": -1.77,
-      "30d_change_pct": -20.01
+      "price": 4.32,
+      "24h_change_pct": -2.63,
+      "30d_change_pct": -19.4
     }
   ],
   "chart_history": {
     "Bitcoin": [
-      {
-        "time": 1795993200,
-        "value": 59367.60635260015
-      },
-      {
-        "time": 1795996800,
-        "value": 59962.53877745269
-      },
-      {
-        "time": 1796000400,
-        "value": 60120.344975925254
-      },
-      {
-        "time": 1796004000,
-        "value": 59889.344112066035
-      },
-      {
-        "time": 1796007600,
-        "value": 60401.08315277296
-      },
       {
         "time": 1796011200,
         "value": 60400.25877487779
@@ -2929,27 +2909,27 @@
         "value": 48097.17982696387
       },
       {
-        "time": 1798584580,
-        "value": 48081.16304143377
+        "time": 1798585200,
+        "value": 48113.20677827369
+      },
+      {
+        "time": 1798588800,
+        "value": 48039.53012901402
+      },
+      {
+        "time": 1798592400,
+        "value": 48145.39356542064
+      },
+      {
+        "time": 1798596000,
+        "value": 48154.290978202225
+      },
+      {
+        "time": 1798599820,
+        "value": 48196.00278193124
       }
     ],
     "Ethereum": [
-      {
-        "time": 1795993200,
-        "value": 1638.2925656572345
-      },
-      {
-        "time": 1795996800,
-        "value": 1654.8389922644114
-      },
-      {
-        "time": 1796000400,
-        "value": 1660.0669373358228
-      },
-      {
-        "time": 1796004000,
-        "value": 1653.1549968910656
-      },
       {
         "time": 1796007600,
         "value": 1671.3581799963188
@@ -5815,27 +5795,27 @@
         "value": 1539.0646282810217
       },
       {
-        "time": 1798584600,
-        "value": 1536.5050305323985
+        "time": 1798585200,
+        "value": 1537.563929381442
+      },
+      {
+        "time": 1798588800,
+        "value": 1536.5789422455653
+      },
+      {
+        "time": 1798592400,
+        "value": 1540.1582677674178
+      },
+      {
+        "time": 1798596000,
+        "value": 1539.7975097704025
+      },
+      {
+        "time": 1798599810,
+        "value": 1544.698522636416
       }
     ],
     "Solana": [
-      {
-        "time": 1795993200,
-        "value": 70.45691043819929
-      },
-      {
-        "time": 1795996800,
-        "value": 71.32402768537537
-      },
-      {
-        "time": 1796000400,
-        "value": 71.39671450413134
-      },
-      {
-        "time": 1796004000,
-        "value": 71.26555941333687
-      },
       {
         "time": 1796007600,
         "value": 71.84187742379574
@@ -8701,31 +8681,27 @@
         "value": 59.3089178602731
       },
       {
-        "time": 1798584590,
-        "value": 59.31399133643682
+        "time": 1798585200,
+        "value": 59.42846946929972
+      },
+      {
+        "time": 1798588800,
+        "value": 59.30486863614143
+      },
+      {
+        "time": 1798592400,
+        "value": 59.47201108153823
+      },
+      {
+        "time": 1798596000,
+        "value": 59.40382404040798
+      },
+      {
+        "time": 1798599820,
+        "value": 59.41838906048483
       }
     ],
     "XRP": [
-      {
-        "time": 1795993200,
-        "value": 0.9290770416083821
-      },
-      {
-        "time": 1795996800,
-        "value": 0.9387027753570902
-      },
-      {
-        "time": 1796000400,
-        "value": 0.9396952195423786
-      },
-      {
-        "time": 1796004000,
-        "value": 0.9347470665235641
-      },
-      {
-        "time": 1796007600,
-        "value": 0.9423266647388322
-      },
       {
         "time": 1796011200,
         "value": 0.9436976741492441
@@ -11587,8 +11563,24 @@
         "value": 0.7487543459815394
       },
       {
-        "time": 1798584560,
-        "value": 0.7505727518246414
+        "time": 1798585200,
+        "value": 0.7505950539164912
+      },
+      {
+        "time": 1798588800,
+        "value": 0.7497791086613101
+      },
+      {
+        "time": 1798592400,
+        "value": 0.7508845190828618
+      },
+      {
+        "time": 1798596000,
+        "value": 0.7497887153098034
+      },
+      {
+        "time": 1798599830,
+        "value": 0.7504536119538308
       }
     ]
   },
@@ -11604,44 +11596,44 @@
     "evaluations": {
       "Bitcoin": {
         "consensus": "WAIT",
-        "buy_votes": 1,
+        "buy_votes": 0,
         "total_strategies": 5,
         "strategies": {
           "trend": "WAIT",
           "momentum": "WAIT",
           "macd": "WAIT",
           "breakout": "WAIT",
-          "mean_reversion": "BUY"
+          "mean_reversion": "WAIT"
         },
         "indicators": {
-          "price": 48081.16304143377,
-          "ema21": 48282.061295721476,
-          "ema50": 48559.03167454008,
-          "macd": -200.22822612251912,
-          "macd_signal": -175.28983232473752,
-          "rsi": 31.414106049291462,
-          "recent_high": 49142.9180008153
+          "price": 48196.00278193124,
+          "ema21": 48238.834674163045,
+          "ema50": 48497.57389783164,
+          "macd": -144.99601553092361,
+          "macd_signal": -168.66921779091987,
+          "rsi": 44.74065521477568,
+          "recent_high": 48905.82712465064
         }
       },
       "Ethereum": {
         "consensus": "WAIT",
-        "buy_votes": 1,
+        "buy_votes": 0,
         "total_strategies": 5,
         "strategies": {
           "trend": "WAIT",
           "momentum": "WAIT",
           "macd": "WAIT",
           "breakout": "WAIT",
-          "mean_reversion": "BUY"
+          "mean_reversion": "WAIT"
         },
         "indicators": {
-          "price": 1536.5050305323985,
-          "ema21": 1545.764856770802,
-          "ema50": 1554.1448977090345,
-          "macd": -6.762610277236263,
-          "macd_signal": -5.321610450179895,
-          "rsi": 27.624147692059324,
-          "recent_high": 1581.620671716856
+          "price": 1544.698522636416,
+          "ema21": 1544.1918557657477,
+          "ema50": 1552.1519835890213,
+          "macd": -4.902419176613421,
+          "macd_signal": -5.509679307398554,
+          "rsi": 45.7342332436984,
+          "recent_high": 1570.8225796858594
         }
       },
       "Solana": {
@@ -11656,41 +11648,41 @@
           "mean_reversion": "WAIT"
         },
         "indicators": {
-          "price": 59.31399133643682,
-          "ema21": 59.40506662367988,
-          "ema50": 59.540555498341035,
-          "macd": -0.10583977047666338,
-          "macd_signal": -0.055605197384639815,
-          "rsi": 38.75454184329471,
-          "recent_high": 60.21257965962243
+          "price": 59.41838906048483,
+          "ema21": 59.411469231671774,
+          "ema50": 59.52375973067684,
+          "macd": -0.05642448798122501,
+          "macd_signal": -0.06286066305517923,
+          "rsi": 46.8790821056869,
+          "recent_high": 60.053056541080025
         }
       },
       "XRP": {
         "consensus": "WAIT",
-        "buy_votes": 1,
+        "buy_votes": 0,
         "total_strategies": 5,
         "strategies": {
           "trend": "WAIT",
           "momentum": "WAIT",
           "macd": "WAIT",
           "breakout": "WAIT",
-          "mean_reversion": "BUY"
+          "mean_reversion": "WAIT"
         },
         "indicators": {
-          "price": 0.7505727518246414,
-          "ema21": 0.7547198977278635,
-          "ema50": 0.7657028018982087,
-          "macd": -0.005709420601668014,
-          "macd_signal": -0.005882917063255412,
-          "rsi": 30.750804075622824,
-          "recent_high": 0.7716290700293054
+          "price": 0.7504536119538308,
+          "ema21": 0.7533002823984329,
+          "ema50": 0.7634156698743105,
+          "macd": -0.0043715485205582105,
+          "macd_signal": -0.005225468041786234,
+          "rsi": 43.58151832462953,
+          "recent_high": 0.7666705296837071
         }
       }
     },
     "candidates": []
   },
   "latest_signal": {
-    "timestamp": "2026-12-29T22:51:15.568222+00:00",
+    "timestamp": "2026-12-30T03:05:14.046196+00:00",
     "status": "no_trade",
     "asset": null,
     "action": "SKIP",
@@ -11702,18 +11694,6 @@
     "rationale": ""
   },
   "history": [
-    {
-      "timestamp": "2026-11-08T01:41:52.391374+00:00",
-      "status": "no_trade",
-      "asset": null,
-      "action": "SKIP",
-      "entry_price": null,
-      "observed_price": null,
-      "target_price": null,
-      "stop_loss_price": null,
-      "risk_reward_ratio": null,
-      "rationale": ""
-    },
     {
       "timestamp": "2026-11-08T07:58:40.773389+00:00",
       "status": "no_trade",
@@ -13708,6 +13688,18 @@
     },
     {
       "timestamp": "2026-12-29T22:51:15.568222+00:00",
+      "status": "no_trade",
+      "asset": null,
+      "action": "SKIP",
+      "entry_price": null,
+      "observed_price": null,
+      "target_price": null,
+      "stop_loss_price": null,
+      "risk_reward_ratio": null,
+      "rationale": ""
+    },
+    {
+      "timestamp": "2026-12-30T03:05:14.046196+00:00",
       "status": "no_trade",
       "asset": null,
       "action": "SKIP",
